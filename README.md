@@ -1,0 +1,2 @@
+# RAG-course
+learning RAG
